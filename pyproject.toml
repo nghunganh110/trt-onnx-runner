@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "trt-onnx-runner"
+version = "1.0.0"
+description = "Clean ONNX Runtime + TensorRT inference wrapper and benchmarking toolkit"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = [
+    "numpy>=1.24.0",
+    "onnxruntime-gpu>=1.17.0",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+vision = ["opencv-python>=4.8.0", "Pillow>=10.0.0"]
+llm = ["transformers>=4.36.0"]
+dev = ["onnx>=1.15.0", "pytest>=8.0.0", "ruff>=0.4.0"]
+
+[project.scripts]
+trt-onnx-bench = "trt_onnx_runner.benchmark:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/trt_onnx_runner"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = ["-ra", "--tb=short"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests", "examples"]

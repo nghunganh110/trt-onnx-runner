@@ -1,0 +1,147 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# TensorRT Cache
+trt_cache/
+trt_*_cache/
+timing_cache/
+*.engine
+*.plan
+*.flatbuffers
+
+# ONNX Models
+*.onnx
+models/
+
+# Test Data
+test_images/
+test_videos/
+results/
+outputs/
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Weights & Biases
+wandb/
+
+# MLflow
+mlruns/
+
+# Benchmark Results
+benchmark_results/
+
+# Configuration (allow yaml but ignore json results)
+!config/*.yaml
+!.secrets.baseline
+benchmark_results.json
+
+# Hatch
+.hatch/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Ruff
+.ruff_cache/
+
+# Coverage
+.coverage
+coverage.xml
+htmlcov/
+
+# Documentation
+site/
+docs/_build/
+
+# Pre-commit
+.pre-commit-cache/
+
+# Pytest
+.pytest_cache/
+
+# Package JSON (but allow config files)
+*.json
+!.secrets.baseline
+!tsconfig.json
+!package.json
+
+# GitHub Actions (requires workflow permissions)
+.github/workflows/
